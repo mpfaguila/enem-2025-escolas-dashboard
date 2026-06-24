@@ -1,0 +1,17 @@
+[theme]
+primaryColor      = "#1565C0"
+backgroundColor   = "#FFFFFF"
+secondaryBackgroundColor = "#F0F4F8"
+textColor         = "#212121"
+font              = "sans serif"
+
+[server]
+maxUploadSize     = 500
+enableCORS        = false
+headless          = true
+
+[browser]
+gatherUsageStats  = false
+
+[runner]
+magicEnabled      = false
